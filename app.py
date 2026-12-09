@@ -73,6 +73,55 @@ add(C,"Handelsrätt – skadestånd","Vad innebär principalansvar?",["Att kunde
 add(C,"Handelsrätt – kredit och pant","Vad är pant?",["En avgift för ett lån","Egendom som lämnas som säkerhet för en skuld","En typ av ränta","Ett muntligt löfte"],1,"Panten kan under vissa förutsättningar användas för att få betalt om skulden inte betalas.")
 add(C,"Handelsrätt – kredit och pant","Vad är borgen?",["Ett lån utan ränta","Ett åtagande att betala om låntagaren inte betalar","En pant i fast egendom","En betalningspåminnelse"],1,"En borgensman går i borgen för någon annans skuld.")
 
+
+# Expanded legal course bank
+C="Handels-, associations- och avtalsrätt"
+add(C,"Avtalsrätt – anbud och accept","Vad innebär löftesprincipen?",["Att anbud och accept normalt är bindande under sin giltighetstid","Att avtal alltid kan återkallas","Att muntliga avtal aldrig gäller","Att bara accepten är bindande"],0,"Anbud och accept är som huvudregel bindande enligt avtalslagens regler.")
+add(C,"Avtalsrätt – anbud och accept","En accept kommer fram efter acceptfristens utgång. Vad gäller normalt?",["Avtal uppstår alltid","Accepten gäller som nytt anbud","Anbudet förlängs automatiskt","Avtalet blir ogiltigt"],1,"En för sen accept räknas normalt som ett nytt anbud.")
+add(C,"Avtalsrätt – anbud och accept","Vad är en konkludent accept?",["En accept genom handlande som tydligt visar att man godtar avtalet","En accept som alltid måste vara skriftlig","En accept som kommer för sent","En accept med nya villkor"],0,"I vissa situationer kan parternas handlande visa att avtal har ingåtts.")
+add(C,"Avtalsrätt – fullmakt","Vem är huvudman vid en fullmakt?",["Den som får fullmakten","Den som ger fullmakten","Den som bevittnar fullmakten","Den som betalar fakturan"],1,"Huvudmannen är den som låter fullmäktigen företräda sig.")
+add(C,"Avtalsrätt – fullmakt","Vad är en ställningsfullmakt?",["Fullmakt som följer av en persons ställning och sedvanliga uppgifter","En fullmakt som alltid skrivs hos notarius publicus","En fullmakt för att sälja fastighet","En fullmakt som bara gäller privatpersoner"],0,"En persons befattning kan ge behörighet att företa rättshandlingar som normalt följer med ställningen.")
+add(C,"Avtalsrätt – fullmakt","En fullmäktig handlar utanför sin behörighet. Vad blir huvudregeln?",["Huvudmannen blir alltid bunden","Huvudmannen blir normalt inte bunden","Tredje man måste alltid betala skadestånd","Avtalet blir automatiskt ett gåvobrev"],1,"Behörigheten är den yttre gränsen för fullmäktigens rätt att binda huvudmannen.")
+add(C,"Avtalsrätt – ogiltighet","Vilken bestämmelse i avtalslagen handlar om oskäliga avtalsvillkor?",["10 §","28 §","36 §","45 §"],2,"36 § avtalslagen ger möjlighet att jämka eller lämna oskäliga avtalsvillkor utan avseende.")
+add(C,"Avtalsrätt – ogiltighet","Vad innebär tvång enligt avtalslagen?",["Att en part pressas att ingå avtal genom otillbörligt tvång","Att en part ångrar sig","Att priset är högt","Att avtalet saknar bilaga"],0,"Tvång kan leda till att rättshandlingen blir ogiltig enligt avtalslagens regler.")
+add(C,"Avtalsrätt – ogiltighet","Vad innebär förklaringsmisstag?",["Att en viljeförklaring fått fel innehåll av misstag","Att en part glömmer betala","Att ett avtal saknar vittnen","Att en part byter adress"],0,"En felskrivning eller felsägning kan i vissa fall påverka om mottagaren får åberopa förklaringen.")
+add(C,"Avtalsrätt – avtalstolkning","Vad är syftet med avtalstolkning?",["Att hitta vad parterna gemensamt avsett eller vad avtalet objektivt betyder","Att alltid ge konsumenten rätt","Att ändra priset","Att göra avtalet muntligt"],0,"Avtalstolkning används för att fastställa avtalets innebörd.")
+add(C,"Handelsrätt – köprätt","När gäller köplagen typiskt?",["När en privatperson köper vara av företag","När köp sker mellan näringsidkare eller mellan privatpersoner","Vid alla konsumentköp","Bara vid fastighetsköp"],1,"Köplagen gäller bland annat köp mellan företag och köp mellan privatpersoner; konsumentköp regleras särskilt.")
+add(C,"Handelsrätt – köprätt","Är köplagen dispositiv?",["Ja, den kan normalt avtalas bort","Nej, den är alltid tvingande","Bara konsumenter kan avtala bort den","Den gäller bara om parterna är överens muntligt"],0,"Köplagen är i huvudsak dispositiv och får ge vika för avtalet, praxis eller handelsbruk.")
+add(C,"Handelsrätt – köprätt","Vad innebär riskens övergång vid köp?",["Vem som bär risken för att varan skadas eller förstörs utan någons vållande","Vem som äger företagets aktier","Vem som betalar moms","Vem som bestämmer priset"],0,"Riskens övergång avgör vem som får bära en olyckshändelse som drabbar varan.")
+add(C,"Handelsrätt – köprätt","Vad innebär säljarens felansvar?",["Att varan ska stämma med avtalet och tillämpliga krav","Att säljaren alltid garanterar evig hållbarhet","Att köparen aldrig behöver undersöka varan","Att priset alltid ska återbetalas"],0,"Bedömningen utgår från avtalet och tillämpliga lagregler om varans egenskaper.")
+add(C,"Handelsrätt – köprätt","Vilken påföljd kan bli aktuell vid fel i vara?",["Avhjälpande","Omleverans","Prisavdrag eller hävning under vissa förutsättningar","Alla ovanstående"],3,"Vilken påföljd som kan användas beror bland annat på felets art och omständigheterna.")
+add(C,"Handelsrätt – köprätt","Vad betyder hävning av köp?",["Att avtalet helt eller delvis går åter enligt reglerna","Att priset automatiskt höjs","Att köparen måste acceptera varan","Att köpet omvandlas till hyra"],0,"Hävning innebär att avtalet går åter, om lagens eller avtalets förutsättningar är uppfyllda.")
+add(C,"Handelsrätt – konsumenträtt","Är konsumentköplagen tvingande till konsumentens fördel?",["Ja, näringsidkaren får normalt inte ge sämre villkor än lagen","Nej, företaget får alltid avtala bort den","Bara vid köp över 10 000 kr","Bara om köpet sker online"],0,"Konsumentköplagen är tvingande till konsumentens fördel.")
+add(C,"Handelsrätt – konsumenträtt","Vem ansvarar konsumenten normalt för att reklamera till?",["Tillverkaren i första hand","Säljaren","Kommunen","Banken"],1,"Konsumenten ska normalt rikta reklamationen mot sin avtalspart, alltså säljaren.")
+add(C,"Handelsrätt – konsumenträtt","Vad gäller normalt för ångerrätt vid distansavtal?",["14 dagar, med lagstadgade undantag","30 dagar utan undantag","Ingen ångerrätt","90 dagar"],0,"Distansavtalslagen ger som huvudregel 14 dagars ångerrätt för konsumenter, med undantag.")
+add(C,"Handelsrätt – konsumenträtt","Vilken myndighet utövar tillsyn över konsumentskydd och marknadsföring?",["Bolagsverket","Konsumentverket","Lantmäteriet","Skatteverket"],1,"Konsumentverket arbetar med konsumentskydd och tillsyn inom sitt ansvarsområde.")
+add(C,"Associationsrätt – företagsformer","Vilken företagsform är inte en juridisk person?",["Aktiebolag","Handelsbolag","Enskild näringsverksamhet","Ekonomisk förening"],2,"Enskild näringsverksamhet drivs av en fysisk person och är inte en egen juridisk person.")
+add(C,"Associationsrätt – företagsformer","Vad kännetecknar en ekonomisk förening?",["Den ska främja medlemmarnas ekonomiska intressen genom ekonomisk verksamhet","Den måste ägas av staten","Den har alltid bara en medlem","Den får inte bedriva näringsverksamhet"],0,"En ekonomisk förening ska främja medlemmarnas ekonomiska intressen genom ekonomisk verksamhet.")
+add(C,"Associationsrätt – handelsbolag","När blir ett handelsbolag juridisk person?",["När bolagsmännen skriver ett privat avtal","När det registreras i handelsregistret","När första fakturan skickas","När bolaget gör vinst"],1,"Handelsbolaget blir juridisk person genom registrering.")
+add(C,"Associationsrätt – handelsbolag","Vad betyder solidariskt ansvar i handelsbolag?",["Varje bolagsman svarar bara för sin procentandel","En borgenär kan kräva hela skulden av vilken bolagsman som helst","Bolagsmännen ansvarar aldrig privat","Endast den äldsta bolagsmannen ansvarar"],1,"Solidariskt ansvar innebär att en borgenär kan kräva hela skulden av en bolagsman.")
+add(C,"Associationsrätt – kommanditbolag","Vad är en kommanditdelägare?",["En bolagsman med begränsat ansvar till sin utfästa insats","En revisor","En styrelseledamot i aktiebolag","En delägare som alltid har obegränsat ansvar"],0,"I kommanditbolag finns minst en komplementär med obegränsat ansvar och minst en kommanditdelägare med begränsat ansvar.")
+add(C,"Associationsrätt – aktiebolag","Vilken lag reglerar aktiebolag?",["Bokföringslagen","Aktiebolagslagen","Köplagen","Räntelagen"],1,"Aktiebolag regleras huvudsakligen av aktiebolagslagen.")
+add(C,"Associationsrätt – aktiebolag","Vem utser normalt verkställande direktör i ett aktiebolag?",["Bolagsstämman","Styrelsen","Revisorn","Alla anställda genom omröstning"],1,"Styrelsen utser normalt VD i publika och privata aktiebolag där VD finns.")
+add(C,"Associationsrätt – aktiebolag","Vad är styrelsens huvudsakliga uppgift?",["Att ansvara för bolagets organisation och förvaltning","Att sköta alla kundbetalningar","Att ensam besluta om utdelning utan stämma","Att granska sig själv som revisor"],0,"Styrelsen ansvarar för bolagets organisation och förvaltning enligt aktiebolagslagen.")
+add(C,"Associationsrätt – aktiebolag","Vad är en bolagsordning?",["Aktiebolagets grundläggande interna regelverk","En anställningsannons","En momsdeklaration","Ett låneavtal"],0,"Bolagsordningen innehåller bland annat bolagets namn, verksamhet, säte och aktiekapital.")
+add(C,"Associationsrätt – aktiebolag","Vad innebär firmateckning?",["Rätten att företräda bolaget och skriva under i dess namn","Rätten att granska bokföringen","Rätten att få utdelning","Rätten att ändra skattelagstiftningen"],0,"Firmatecknare kan företräda bolaget inom ramen för sin firmateckningsrätt.")
+add(C,"Associationsrätt – kapital och ansvar","Vad är bundet eget kapital i ett aktiebolag?",["Kapital som enligt reglerna inte fritt kan delas ut","Alla pengar på bankkontot","Bolagets leverantörsskulder","Årets omsättning"],0,"Aktiekapital och vissa fonder är exempel på bundet eget kapital.")
+add(C,"Associationsrätt – kapital och ansvar","Vad kan en värdeöverföring från aktiebolag vara?",["Utdelning till aktieägare","Vanlig betalning av en leverantörsfaktura","Inbetalning från kund","Löneutbetalning enligt avtal"],0,"Utdelning är en form av värdeöverföring och måste följa aktiebolagslagens regler.")
+add(C,"Associationsrätt – kapital och ansvar","Vad är syftet med försiktighetsregeln vid utdelning?",["Att skydda bolaget och dess borgenärer","Att garantera aktieägarna hög utdelning","Att ersätta årsredovisningen","Att undvika bolagsstämma"],0,"Utdelning får bara ske om den är försvarlig med hänsyn till verksamhetens risker, kapitalbehov och ställning.")
+add(C,"Associationsrätt – kapital och ansvar","När ska styrelsen genast upprätta kontrollbalansräkning enligt huvudregeln?",["När det finns skäl att anta att eget kapital understiger hälften av registrerat aktiekapital","Varje gång bolaget har en förlustmånad","När en kund inte betalar","När bolaget byter revisor"],0,"Kontrollbalansräkningsreglerna ska fånga upp risk för kapitalbrist.")
+add(C,"Handelsrätt – skadestånd","Vilka grundförutsättningar krävs normalt för culpaansvar?",["Skada, vårdslöshet och orsakssamband","Enbart att någon är missnöjd","Enbart att ett avtal finns","Enbart att skadan är dyr"],0,"Det krävs normalt en skada, ett ansvarsgrundande handlande och orsakssamband; adekvans bedöms också.")
+add(C,"Handelsrätt – skadestånd","Vad betyder adekvat kausalitet?",["Ett tillräckligt nära och förutsebart samband mellan handling och skada","Att skadan alltid är avsiktlig","Att skadan måste vara fysisk","Att två personer delar på skadan"],0,"Skadan ska vara en tillräckligt typisk och förutsebar följd av handlingen.")
+add(C,"Handelsrätt – skadestånd","Vad är ren förmögenhetsskada?",["Ekonomisk skada utan samband med person- eller sakskada","Skada på en bil","En personskada","En skada på ett hus"],0,"Ren förmögenhetsskada är ekonomisk skada som uppkommer utan person- eller sakskada.")
+add(C,"Handelsrätt – skadestånd","Vad innebär medvållande?",["Att den skadelidande själv har bidragit till skadan","Att arbetsgivaren alltid ansvarar","Att två avtal ingås samtidigt","Att en försäkring tecknas"],0,"Den skadelidandes eget agerande kan i vissa fall leda till att skadeståndet jämkas.")
+add(C,"Handelsrätt – skadestånd","Vad är principalansvar enligt skadeståndslagen?",["Arbetsgivarens ansvar för arbetstagares skador i tjänsten","Förälders ansvar för alla vuxna barns skulder","Köparens ansvar för säljarens misstag","Styrelsens ansvar för kunders privata lån"],0,"Arbetsgivare kan ansvara för skador som arbetstagare vållar genom fel eller försummelse i tjänsten.")
+add(C,"Handelsrätt – kredit och pant","Vad är skillnaden mellan proprieborgen och enkel borgen?",["Vid proprieborgen kan borgenären kräva borgensmannen direkt; vid enkel borgen krävs normalt att gäldenären inte kan betala","Enkel borgen är alltid större belopp","Proprieborgen gäller bara företag","Det finns ingen skillnad"],0,"Proprieborgen innebär ansvar såsom för egen skuld. Vid enkel borgen måste borgenären normalt först visa att gäldenären inte kan betala.")
+add(C,"Handelsrätt – kredit och pant","Vad innebär panträtt?",["En säkerhetsrätt i egendom för en fordran","En rätt att ta ut moms","En rätt att säga upp anställda","En typ av företagsform"],0,"Panträtt ger borgenären säkerhet i viss egendom.")
+add(C,"Handelsrätt – kredit och pant","Vad är en borgenär?",["Den som har en fordran och har rätt att få betalt","Den som är skyldig pengar","En person som vittnar vid avtal","En anställd som sköter lön"],0,"Borgenären är den som har rätt att kräva betalning.")
+add(C,"Handelsrätt – kredit och pant","Vad är en gäldenär?",["Den som är skyldig pengar","Den som har en fordran","En revisor","En firmatecknare"],0,"Gäldenären är den som har en skuld.")
+add(C,"Handelsrätt – kredit och pant","Vad innebär regressrätt för en borgensman som betalat skulden?",["Möjlighet att kräva tillbaka beloppet från huvudgäldenären","Rätt att behålla gäldenärens egendom utan grund","Rätt att skriva av alla skulder","Rätt att ändra låneavtalet retroaktivt"],0,"Den som betalat någon annans skuld kan normalt ha regressrätt mot den ursprunglige gäldenären.")
+
+
 # IT för ekonomer
 C="IT för ekonomer"
 add(C,"Digital arbetsmiljö","Vad är tvåfaktorsautentisering?",["Att använda två olika lösenord samtidigt","Att verifiera identiteten med två olika typer av bevis","Att dela lösenord med en kollega","Att logga in två gånger på samma sida"],1,"Tvåfaktorsautentisering lägger till ett extra skydd utöver lösenordet.")
@@ -150,7 +199,7 @@ if "done" not in st.session_state: st.session_state.done = set()
 if "seen" not in st.session_state: st.session_state.seen = set()
 if "exam_questions" not in st.session_state: st.session_state.exam_questions = None
 if "exam_score" not in st.session_state: st.session_state.exam_score = None
-if "selected_course" not in st.session_state: st.session_state.selected_course = C
+if "selected_course" not in st.session_state: st.session_state.selected_course = "Handels-, associations- och avtalsrätt"
 
 course_names = [x["name"] for x in COURSES]
 def course_status(course):
@@ -292,20 +341,35 @@ elif st.session_state.page=="Prov":
                 ans=st.session_state.get(f"exam_ans_{i}")
                 if ans==q["options"][q["correct"]]: score+=1
             st.session_state.exam_score=(score,len(st.session_state.exam_questions))
+            st.session_state.exam_review=[]
+            for i,q in enumerate(st.session_state.exam_questions):
+                submitted=st.session_state.get(f"exam_ans_{i}")
+                st.session_state.exam_review.append((q,submitted))
             st.session_state.exam_questions=None
             st.rerun()
     if st.session_state.exam_score:
         score,n=st.session_state.exam_score
         st.success(f"Resultat: {score} av {n} rätt – {round(score/n*100)} %.")
         if score/n>=.8: st.balloons()
+        with st.expander("Gå igenom facit"):
+            for i,(q,submitted) in enumerate(st.session_state.get("exam_review",[]),1):
+                st.markdown(f'**{i}. {q["question"]}**')
+                if submitted==q["options"][q["correct"]]:
+                    st.success("Ditt svar var rätt.")
+                else:
+                    st.error("Ditt svar: " + (submitted or "Inget svar"))
+                    st.info("Rätt svar: " + q["options"][q["correct"]])
+                st.caption(q["explanation"])
         if st.button("Gör ett nytt prov"):
-            st.session_state.exam_score=None; st.rerun()
+            st.session_state.exam_score=None
+            st.session_state.exam_review=[]
+            st.rerun()
 
 elif st.session_state.page=="Framsteg":
     st.markdown("### Dina framsteg")
     st.metric("Markerade frågor",done,f"av {total}")
     st.progress(min(done/max(total,1),1.0))
-    st.caption("Framsteg sparas i den aktiva appsessionen. För permanent sparning mellan enheter behöver vi senare lägga till databas eller inloggning.")
+    st.caption("Framsteg sparas under den aktiva sessionen. Om appen startas om kan de nollställas; permanent synkronisering kräver en separat databas och inloggning.")
     for course in COURSES:
         n=sum(1 for q in Q if q["course"]==course["name"])+sum(1 for o in OPEN if o[0]==course["name"])
         if n:
